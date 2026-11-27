@@ -46,18 +46,18 @@
     left: 10px!important;
 }
 #content-title h1{
-    color:#000;
+    color:#4B9960;
     font-family: 'Monsterrat_Black';
-    font-size: 50px!important;
+    font-size: 40px!important;
     letter-spacing: -1.5px;
     /*text-shadow: 0px 0px 7px rgba(0,0,0,0.9);
     background-color: rgba(0, 0, 0, 0.7);*/
     padding: 0px 10px 0px 10px;
 }
 #content-title h3{
-    color:#000;
+    color:#4B9960;
     font-family: 'Montserrat_Bold';
-    font-size: 30px!important;
+    font-size: 25px!important;
     /*text-shadow: 0px 0px 7px rgba(0,0,0,0.75);*/
     margin-top: -10px;
     margin-left: 11px;
@@ -308,8 +308,47 @@
     justify-content: center; /* texte centré horizontalement */
     text-align: center;     /* centre aussi les lignes multi-lignes */
     padding: 10px;
-    background: #f7f3ee;   /* fond discret, ajustable */
+    background: #ADD2B7;   /* fond discret, ajustable */
     border-radius: 8px;
+}
+
+
+/* ------------------ MOBILE ------------------ */
+@media (max-width: 768px) {
+
+    /* Titre principal de la storymap : masqué sur téléphone */
+    #content-title {
+        display: none !important;
+    }
+    /* Variante si vous préférez le garder en petit :
+    #content-title h1 { font-size: 22px !important; padding: 0 5px; }
+    #content-title h3 { font-size: 14px !important; margin-left: 5px; }
+    */
+
+    /* Titre de chaque fiche plus discret */
+    .title {
+        font-size: 13px;
+    }
+
+    /* Flèches : entièrement visibles, ancrées en bas de l'écran */
+    .carButton {
+        width: 45px !important;
+        height: 45px !important;
+        border-radius: 50%;
+        background-color: rgba(238, 193, 38, 0.9) !important; /* jaune du faire-part */
+        color: #000;
+        z-index: 1050; /* au-dessus de la fiche */
+    }
+    .precButton {
+        left: 12px !important;
+        right: auto !important;
+        bottom: 14px !important;
+    }
+    .nextButton {
+        right: 12px !important;
+        left: auto !important;
+        bottom: 14px !important;
+    }
 }
 
 /* En dessous de 768px (mobile), les blocs passent l'un sous l'autre */
@@ -319,5 +358,22 @@
     }
     .tbzh-duo-image img {
         max-height: 180px;
+    }
+
+    /* Adresse / Horaire empilés */
+    .tbzh-colonnes {
+        flex-direction: column;
+        padding: 10px 15px 5px;
+        gap: 8px;
+    }
+    .tbzh-col {
+        flex: 1 1 auto;      /* chaque bloc occupe toute la largeur */
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 8px;
+    }
+    .tbzh-col .sub-title {
+        margin: 0;           /* le libellé (ADRESSE / HORAIRE) reste sur la même ligne */
     }
 }
