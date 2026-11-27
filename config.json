@@ -10,7 +10,7 @@
 	},
 	"data": {
         "title": "Mariage d'Elodie et Luc" ,
-        "subtitle":"",
+        "subtitle":""Fêtons l'amour !,
         "template": {"name": "carousel", "options": {"width":"30%", "color":"#7f8c8d"} },
 		"id": "id",
 		"url": "data/lieux_3857.geojson",
