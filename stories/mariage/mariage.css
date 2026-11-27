@@ -335,7 +335,7 @@
         width: 45px !important;
         height: 45px !important;
         border-radius: 50%;
-        background-color: rgba(238, 193, 38, 0.9) !important; /* jaune du faire-part */
+        background-color: rgba(0, 0, 0, 0.9) !important; /* jaune du faire-part */
         color: #000;
         z-index: 1050; /* au-dessus de la fiche */
     }

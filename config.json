@@ -2,7 +2,7 @@
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [526259,5467280],
-		"zoom": 16,
+		"zoom": 15,
 		"width": "100%",
         "overview": false,
         "url" : "https://map.tourinfra.com/tiles/kompass_osm/{z}/{x}/{y}.png",
