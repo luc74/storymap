@@ -3,18 +3,6 @@
     {{nom}}
 </div>
 
-<!-- ===== Image en background avec texte par-dessus ===== -->
-<div class="tbzh-duo">
-    <div class="tbzh-duo-image">
-        <img src="{{lien_image}}" alt="{{nom}}" />
-    </div>
-    <div class="tbzh-duo-texte">
-        {{texte}}
-    </div>
-</div>
-
-
-
 <!-- ===== Deux colonnes : adresse (gauche) / horaires (droite) ===== -->
 <div class="tbzh-colonnes">
     <div class="tbzh-col tbzh-col-gauche">
@@ -38,3 +26,16 @@
         <div class="tbzh-info">{{horraire}}</div>
     </div>
 </div>
+
+<!-- ===== Image en background avec texte par-dessus ===== -->
+<div class="tbzh-duo">
+    <div class="tbzh-duo-image">
+        <img src="{{lien_image}}" alt="{{nom}}" />
+    </div>
+    <div class="tbzh-duo-texte">
+        {{texte}}
+    </div>
+</div>
+
+
+

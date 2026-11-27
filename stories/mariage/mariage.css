@@ -349,15 +349,33 @@
         left: auto !important;
         bottom: 14px !important;
     }
-}
 
-/* En dessous de 768px (mobile), les blocs passent l'un sous l'autre */
-@media (max-width: 768px) {
+    /* Image avec texte par-dessus */
     .tbzh-duo {
+        position: relative;      /* repère pour le texte en absolu */
         flex-direction: column;
+        margin: 10px 0;
+    }
+    .tbzh-duo-image {
+        flex: none;
     }
     .tbzh-duo-image img {
-        max-height: 180px;
+        width: 100%;
+        max-height: 200px;
+        border-radius: 8px;
+    }
+    .tbzh-duo-texte {
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        border-radius: 8px;
+        background: rgba(0, 0, 0, 0.45);        /* voile sombre pour la lisibilité */
+        color: #fff;
+        display: flex;
+        align-items: flex-end;                  /* texte posé en bas de l'image */
+        justify-content: center;
+        text-align: center;
+        padding: 10px;
+        font-family: "Montserrat_Light", sans-serif !important; /* police garantie */
     }
 
     /* Adresse / Horaire empilés */
