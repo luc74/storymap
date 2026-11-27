@@ -1,5 +1,5 @@
 <!-- ===== Titre centré ===== -->
-<div class="tbzh-titre">
+<div class="title">
     {{nom}}
 </div>
 
@@ -14,7 +14,7 @@
 <!-- ===== Deux colonnes : adresse (gauche) / horaires (droite) ===== -->
 <div class="tbzh-colonnes">
     <div class="tbzh-col tbzh-col-gauche">
-        <div class="tbzh-titre-bloc">
+        <div class="sub-title">
             <svg class="tbzh-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
                 <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
                 <circle cx="12" cy="10" r="3"/>
@@ -24,7 +24,7 @@
         <div class="tbzh-info">{{adresse}}</div>
     </div>
     <div class="tbzh-col tbzh-col-droite">
-        <div class="tbzh-titre-bloc">
+        <div class="sub-title">
             <svg class="tbzh-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="12" cy="12" r="10"/>
                 <polyline points="12 6 12 12 16 14"/>

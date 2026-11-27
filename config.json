@@ -1,12 +1,12 @@
 {   "splash": {},
-    "theme": {"css":"stories/mariage/tournage_bzh"},
+    "theme": {"css":"stories/mariage/mariage.css"},
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [527198,5466811],
-		"zoom": 10,
+		"zoom": 5,
 		"width": "100%",
         "overview": true,
-        "url" : "https://{a-c}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
+        "url" : "http://{a-c}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
         "animation": false
 	},
 	"data": {
@@ -32,8 +32,8 @@
 		},		
 		"hightlightstyle": {
             "icon": {
-                "src" : "https://kartenn.region-bretagne.fr/storymap/stories/dinan_leon/image/placeholder_black_light.svg",
-                "scale" : 0.09
+                "src" : "img/alliance-mairie.svg",
+                "scale" : 0.1
             }
 		}
 	},
