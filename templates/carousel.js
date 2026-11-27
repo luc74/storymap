@@ -11,19 +11,19 @@ templates.carousel = function(dom, div) {
     window.smCarouselTo = function(n) {
         bootstrap.Carousel.getOrCreateInstance(
             document.querySelector("#myCarousel"),
-            {interval: 5000, ride: "carousel"}
+            {interval: false, ride: false}
         ).to(n);
     };
     window.smCarouselNext = function() {
         bootstrap.Carousel.getOrCreateInstance(
             document.querySelector("#myCarousel"),
-            {interval: 5000, ride: "carousel"}
+            {interval: false, ride: false}
         ).next();
     };
     window.smCarouselPrev = function() {
         bootstrap.Carousel.getOrCreateInstance(
             document.querySelector("#myCarousel"),
-            {interval: 5000, ride: "carousel"}
+            {interval: false, ride: false}
         ).prev();
     };
     var _dom = dom;
