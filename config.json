@@ -3,13 +3,14 @@
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [526259,5467280],
-		"zoom": 10,
+		"zoom": 13,
 		"width": "100%",
         "overview": false,
         "url" : "https://map.tourinfra.com/tiles/kompass_osm/{z}/{x}/{y}.png",
         "animation": true,
 		"animation_duration_ms": 2000,
-		"initial_view_center":[526259,5467280]
+		"initial_zoom": 17,
+		"initial_view_center":[531054,5458262]
 	},
 	"data": {
         "title": "Mariage d'Elodie et Luc" ,
@@ -35,7 +36,7 @@
 		"hightlightstyle": {
             "icon": {
                 "src" : "img/alliance-mairie.svg",
-                "scale" : 0.1
+                "scale" : 0.07
             }
 		}
 	},
