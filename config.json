@@ -3,9 +3,9 @@
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [527198,5466811],
-		"zoom": 5,
+		"zoom": 20,
 		"width": "100%",
-        "overview": true,
+        "overview": false,
         "url" : "http://{a-c}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
         "animation": false
 	},
