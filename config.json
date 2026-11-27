@@ -2,12 +2,15 @@
     "theme": {"css":"stories/mariage/mariage.css"},
     "tooltip" : {"fields": ["nom"]},
 	"map": {
-		"center": [527198,5466811],
-		"zoom": 20,
+		"center": [526259,5467280],
+		"zoom": 15,
 		"width": "100%",
         "overview": false,
-        "url" : "http://{a-c}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
-        "animation": false
+        "url" : "https://map.tourinfra.com/tiles/kompass_osm/{z}/{x}/{y}.png",
+        "animation": "true",
+		"animation_duration_ms": 2000,
+		"initial_view_center":[526259,5467280]
+  }
 	},
 	"data": {
         "title": "Mariage d'Elodie et Luc" ,
