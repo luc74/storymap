@@ -4,12 +4,16 @@
 </div>
 
 <!-- ===== Image en background avec texte par-dessus ===== -->
-<div class="tbzh-hero" style="background-image: url('{{lien_image}}');">
-    <div class="tbzh-hero-overlay"></div>
-    <div class="tbzh-hero-texte">
+<div class="tbzh-duo">
+    <div class="tbzh-duo-image">
+        <img src="{{lien_image}}" alt="{{nom}}" />
+    </div>
+    <div class="tbzh-duo-texte">
         {{texte}}
     </div>
 </div>
+
+
 
 <!-- ===== Deux colonnes : adresse (gauche) / horaires (droite) ===== -->
 <div class="tbzh-colonnes">
@@ -29,7 +33,7 @@
                 <circle cx="12" cy="12" r="10"/>
                 <polyline points="12 6 12 12 16 14"/>
             </svg>
-            HORAIRES
+            HORAIRE
         </div>
         <div class="tbzh-info">{{horraire}}</div>
     </div>
