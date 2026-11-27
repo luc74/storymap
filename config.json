@@ -37,4 +37,9 @@
             }
 		}
 	},
+	"extradata": {
+		"url": "",
+		"linkfield" : ""
+	}
+
 }
