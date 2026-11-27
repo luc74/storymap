@@ -1,9 +1,9 @@
 {   "splash": {},
-    "theme": {"css":"stories/dinan_leon/dinan_leon_t3.css"},
+    "theme": {"css":"css/dinan_leon_t3.css"},
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [527198,5466811],
-		"zoom": 16,
+		"zoom": 10,
 		"width": "100%",
         "overview": false,
         "url" : "https://{a-c}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
@@ -38,7 +38,7 @@
 		}
 	},
 	"extradata": {
-		"url": "stories/dinan_leon/dinan_lehon_bis.csv",
+		"url": "",
 		"linkfield" : "id"
 	}
 
