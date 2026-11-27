@@ -3,7 +3,7 @@
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [526259,5467280],
-		"zoom": 15,
+		"zoom": 10,
 		"width": "100%",
         "overview": false,
         "url" : "https://map.tourinfra.com/tiles/kompass_osm/{z}/{x}/{y}.png",
@@ -14,9 +14,9 @@
 	"data": {
         "title": "Mariage d'Elodie et Luc" ,
         "subtitle":"Le 21 août 2027",
-        "template": {"name": "carousel", "options": {"width":"50%", "color":"#7f8c8d"} },
+        "template": {"name": "carousel", "options": {"width":"30%", "color":"#7f8c8d"} },
 		"url": "data/lieux_3857.geojson",
-        "orderby": "id",
+        "orderby": "ordre",
 		"fields": [],
 		"tpl":"tpl/mariage.mst",
         "analyse": {
