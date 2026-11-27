@@ -312,6 +312,32 @@
     border-radius: 8px;
 }
 
+/* ===== Lien itinéraire ===== */
+.tbzh-lien {
+    padding: 0 15px 10px;
+    text-align: center;
+}
+.tbzh-lien a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Montserrat_Bold";
+    font-size: 14px;
+    color: #eec126;
+    text-decoration: none;
+    border: 1px solid #eec126;
+    border-radius: 8px;
+    padding: 6px 14px;
+}
+.tbzh-lien a:hover {
+    background: #eec126;
+    color: #000;
+}
+.tbzh-lien .tbzh-icone {
+    width: 16px;
+    height: 16px;
+}
+
 
 /* ------------------ MOBILE ------------------ */
 @media (max-width: 768px) {

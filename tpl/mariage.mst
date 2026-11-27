@@ -27,6 +27,22 @@
     </div>
 </div>
 
+<!-- ===== Lien itinéraire ===== -->
+{{#lien}}
+<div class="tbzh-lien">
+    <a href="{{lien}}" target="_blank" rel="noopener">
+        <svg class="tbzh-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 11l1.5-4a2 2 0 0 1 1.9-1.3h7.2a2 2 0 0 1 1.9 1.3L19 11"/>
+            <path d="M3 11h18v5h-2"/>
+            <path d="M3 16h2"/>
+            <circle cx="7.5" cy="18" r="2"/>
+            <circle cx="16.5" cy="18" r="2"/>
+        </svg>
+        Se rendre sur place
+    </a>
+</div>
+{{/lien}}
+
 <!-- ===== Image en background avec texte par-dessus ===== -->
 <div class="tbzh-duo">
     <div class="tbzh-duo-image">
