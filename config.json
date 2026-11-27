@@ -6,7 +6,7 @@
 		"width": "100%",
         "overview": false,
         "url" : "https://map.tourinfra.com/tiles/kompass_osm/{z}/{x}/{y}.png",
-        "animation": false,
+        "animation": false
 	},
 	"data": {
         "title": "Mariage d'Elodie et Luc" ,
