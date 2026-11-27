@@ -1,5 +1,4 @@
-{   "splash": {},
-    "theme": {"css":"stories/mariage/mariage.css"},
+{   "theme": {"css":"stories/mariage/mariage.css"},
     "tooltip" : {"fields": ["nom"]},
 	"map": {
 		"center": [526259,5467280],

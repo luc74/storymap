@@ -6,6 +6,26 @@ var template = new templates.carousel(document, $("#template"));
 
 */
 templates.carousel = function(dom, div) {
+    /* Bootstrap 5 ne fournit plus l'API jQuery ($('.carousel').carousel()).
+       Ces helpers globaux remplacent les appels Bootstrap 4. */
+    window.smCarouselTo = function(n) {
+        bootstrap.Carousel.getOrCreateInstance(
+            document.querySelector("#myCarousel"),
+            {interval: 5000, ride: "carousel"}
+        ).to(n);
+    };
+    window.smCarouselNext = function() {
+        bootstrap.Carousel.getOrCreateInstance(
+            document.querySelector("#myCarousel"),
+            {interval: 5000, ride: "carousel"}
+        ).next();
+    };
+    window.smCarouselPrev = function() {
+        bootstrap.Carousel.getOrCreateInstance(
+            document.querySelector("#myCarousel"),
+            {interval: 5000, ride: "carousel"}
+        ).prev();
+    };
     var _dom = dom;
     var _div = div;
     var _tpl;     
@@ -45,10 +65,10 @@ templates.carousel = function(dom, div) {
         $("#panel-story").append(tpl);
         _div.append([
             '<div class="carButton precButton" style="opacity: 1;">',
-            '<a data-actual-slide="0" onclick="$(\'.carousel\').carousel(parseInt(this.getAttribute(\'data-actual-slide\'))-1);"><i class="bi bi-arrow-left-short"></i></a>',
+            '<a data-actual-slide="0" onclick="smCarouselTo(parseInt(this.getAttribute(\'data-actual-slide\'))-1);"><i class="bi bi-arrow-left-short"></i></a>',
             '</div>',
             '<div class="carButton nextButton" style="opacity: 1;">',
-            '<a data-actual-slide="0" onclick="$(\'.carousel\').carousel(parseInt(this.getAttribute(\'data-actual-slide\'))+1);"><i class="bi bi-arrow-right-short"></i></a></div>',
+            '<a data-actual-slide="0" onclick="smCarouselTo(parseInt(this.getAttribute(\'data-actual-slide\'))+1);"><i class="bi bi-arrow-right-short"></i></a></div>',
             '<div class="progress">',
             '<div class="progress-bar progress-bar-custom" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%;">',
             '<span class="visually-hidden">0% Complete</span>',
@@ -63,7 +83,7 @@ templates.carousel = function(dom, div) {
         $(".carousel-inner").append(data.carousel_items);
         $(".carousel-indicators button").first().addClass("active");
         $(".carousel-inner .item").first().addClass("active");
-        $(".carousel").carousel();
+        window.smCarouselTo(0);
         $(".carousel").on('slide.bs.carousel', function(e) {
             var direction = (e.direction === "right") ? -1 : +1;
             var actual_slide = parseInt($(".nextButton a").attr("data-actual-slide"));
@@ -86,7 +106,7 @@ templates.carousel = function(dom, div) {
         //play audio if exists
         if (_audioAutoplay) {            
             $("audio").each(function(id, audio) {audio.addEventListener('ended', function (e) {
-                     $(".carousel").carousel('next');
+                     smCarouselNext();
                     });}
             );
             ks.audio("#c1");            
@@ -210,7 +230,7 @@ templates.carousel = function(dom, div) {
 
 
     document.addEventListener("ks_click", function(e) {
-        $('.carousel').carousel(e.detail.storyid - 1);
+        smCarouselTo(e.detail.storyid - 1);
         $(".carButton a").attr("data-actual-slide", e.detail.storyid - 1);
     });
 
@@ -221,10 +241,10 @@ templates.carousel = function(dom, div) {
             $(this).one("touchmove", function(event){
             var xMove = event.originalEvent.touches[0].pageX;
             if( Math.floor(xClick - xMove) > 5 ){
-                $(".carousel").carousel('next');
+                smCarouselNext();
             }
             else if( Math.floor(xClick - xMove) < -5 ){
-                $(".carousel").carousel('prev');
+                smCarouselPrev();
             }
         });
         $(".carousel").on("touchend", function(){
