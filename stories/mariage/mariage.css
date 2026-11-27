@@ -361,7 +361,7 @@
     }
     .tbzh-duo-image img {
         width: 100%;
-        max-height: 200px;
+        max-height: 150px;
         border-radius: 8px;
     }
     .tbzh-duo-texte {
@@ -371,7 +371,7 @@
         background: rgba(0, 0, 0, 0.45);        /* voile sombre pour la lisibilité */
         color: #fff;
         display: flex;
-        align-items: flex-end;                  /* texte posé en bas de l'image */
+        align-items: center;                  /* texte posé en bas de l'image */
         justify-content: center;
         text-align: center;
         padding: 10px;
