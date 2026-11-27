@@ -7,7 +7,7 @@
 		"width": "100%",
         "overview": false,
         "url" : "https://map.tourinfra.com/tiles/kompass_osm/{z}/{x}/{y}.png",
-        "animation": "true",
+        "animation": true,
 		"animation_duration_ms": 2000,
 		"initial_view_center":[526259,5467280]
   }
