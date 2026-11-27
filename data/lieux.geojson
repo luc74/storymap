@@ -3,7 +3,7 @@
 "name": "lieux",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2154" } },
 "features": [
-{ "type": "Feature", "properties": { "id": 1, "nom": "Mairie des Angles", "adresse": "1 Av. Jules Ferry, 30133 Les Angles", "horraire": "13h30", "texte": "La cérémonie civile sera célébrée le 21 aout 2027 à 13h30 à la mairie des Angles" }, "geometry": { "type": "Point", "coordinates": [ 842363.174666162347421, 6318867.195980306714773 ] } },
+{ "type": "Feature", "properties": { "id": 1, "nom": "Mairie des Angles", "adresse": "1 Av. Jules Ferry, 30133 Les Angles", "horraire": "13h30", "texte": "La cérémonie civile sera célébrée à 13h30 à la mairie des Angles" }, "geometry": { "type": "Point", "coordinates": [ 842363.174666162347421, 6318867.195980306714773 ] } },
 { "type": "Feature", "properties": { "id": 2, "nom": "Eglise", "adresse": "1 Rue Notre Dame, 30133 Les Angles", "horraire": "14h30", "texte": "La cérémonie civile sera suivie d'une cérémonie religieuse à 14h30 à l’Eglise des Angles." }, "geometry": { "type": "Point", "coordinates": [ 841798.693865965818986, 6318672.044107678346336 ] } },
 { "type": "Feature", "properties": { "id": 3, "nom": "Le Mas des Vignes", "adresse": "1 Chem. des Vignes, 30290 Saint-Victor-la-Coste", "horraire": "17h30", "texte": "Enfin, le moment que vous attendez tous : l'apéro pour lequel nous nous retrouverons au Mas des Vignes à St-Victor la Coste ! " }, "geometry": { "type": "Point", "coordinates": [ 832078.535269762156531, 6331406.782452228479087 ] } }
 ]
