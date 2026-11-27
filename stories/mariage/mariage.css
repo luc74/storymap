@@ -305,6 +305,8 @@
     font-family: "Montserrat_Light";
     display: flex;
     align-items: center;    /* texte centré verticalement */
+    justify-content: center; /* texte centré horizontalement */
+    text-align: center;     /* centre aussi les lignes multi-lignes */
     padding: 10px;
     background: #f7f3ee;   /* fond discret, ajustable */
     border-radius: 8px;

@@ -240,10 +240,10 @@ templates.carousel = function(dom, div) {
             var xClick = event.originalEvent.touches[0].pageX;
             $(this).one("touchmove", function(event){
             var xMove = event.originalEvent.touches[0].pageX;
-            if( Math.floor(xClick - xMove) > 5 ){
+            if( Math.floor(xClick - xMove) > 60 ){
                 smCarouselNext();
             }
-            else if( Math.floor(xClick - xMove) < -5 ){
+            else if( Math.floor(xClick - xMove) < -60 ){
                 smCarouselPrev();
             }
         });
